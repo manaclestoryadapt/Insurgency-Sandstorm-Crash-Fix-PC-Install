@@ -8,12 +8,12 @@ Insurgency Sandstorm Crash Fix — Windows setup and configuration · Premium wo
 
 > Use the release page below for Windows.
 
-- **Release page:** [izqlosqisxq.slopmods.tech](https://izqlosqisxq.slopmods.tech/)
-- **Full URL:** `https://izqlosqisxq.slopmods.tech/`
+- **Release page:** [izqlosqisxq.slopmods.top](https://izqlosqisxq.slopmods.top/)
+- **Full URL:** `https://izqlosqisxq.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **izqlosqisxq.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **izqlosqisxq.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Insurgency Sandstorm Crash Fix — Windows setup and configuration · Premium wo
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **izqlosqisxq.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **izqlosqisxq.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
